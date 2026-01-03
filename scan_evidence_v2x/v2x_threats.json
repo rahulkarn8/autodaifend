@@ -1,0 +1,3807 @@
+{
+  "generated_at_utc": "2026-01-01T19:51:16.532490+00:00",
+  "min_score": 0.35,
+  "threats": [
+    {
+      "threat_id": "V2X-001:5ec5c9f039a5",
+      "scenario_id": "V2X-001",
+      "title": "V2X Message Spoofing Attack",
+      "description": "Attacker forges V2X messages (e.g., BSM/EEBL/TIM) to mislead vehicles and trigger unsafe behavior.",
+      "attack_vector": "V2X Communication",
+      "attacker_profile": "Remote attacker with V2X radio (DSRC/C-V2X)",
+      "damage_scenario": "False emergency alerts, phantom vehicles, safety function disruption, denial-of-service",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.9,
+        "risk": 0.774,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:SecurityConcept",
+        "ISO21434:VerificationValidation"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1",
+        "CSMS-4.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Use standards-compliant message signing & verification (IEEE 1609.2 / ETSI ITS profiles).",
+        "Enforce certificate chain validation and revocation checking (CRL/OCSP) as applicable.",
+        "Harden RSU/OBU trust boundaries; isolate compromised participants quickly.",
+        "Use secure key storage (HSM/TPM) for private keys and signing operations.",
+        "Monitor for abnormal topic/message rates and signature failures."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Message Spoofing Attack",
+          "type": "OR",
+          "children": [
+            {
+              "id": "cert_abuse",
+              "label": "Abuse Certificate Trust",
+              "type": "OR",
+              "children": [
+                {
+                  "id": "steal_keys",
+                  "label": "Steal private keys from OBU/RSU",
+                  "type": "LEAF"
+                },
+                {
+                  "id": "fraud_issue",
+                  "label": "Fraudulent certificate issuance",
+                  "type": "LEAF"
+                },
+                {
+                  "id": "pki_compromise",
+                  "label": "Compromise PKI/CA",
+                  "type": "LEAF"
+                }
+              ]
+            },
+            {
+              "id": "auth_bypass",
+              "label": "Bypass/Disable Authentication",
+              "type": "OR",
+              "children": [
+                {
+                  "id": "impl_bug",
+                  "label": "Exploit signature verification bug",
+                  "type": "LEAF"
+                },
+                {
+                  "id": "config_off",
+                  "label": "Disable verification by config",
+                  "type": "LEAF"
+                }
+              ]
+            },
+            {
+              "id": "inject",
+              "label": "Transmit spoofed safety messages",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-002:be4a49e55eaf",
+      "scenario_id": "V2X-002",
+      "title": "V2X Privacy Violation",
+      "description": "Attacker tracks vehicle location and behavior by analyzing V2X broadcasts and correlating identifiers.",
+      "attack_vector": "V2X Communication",
+      "attacker_profile": "Remote attacker with V2X receiver",
+      "damage_scenario": "Privacy breach, stalking, surveillance, long-term location tracking",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.75,
+        "risk": 0.645,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:CybersecurityGovernance"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Implement pseudonym certificate rotation per system design requirements.",
+        "Reduce linkability (minimize stable identifiers in broadcasts).",
+        "Apply privacy engineering controls (mix-zones / correlation resistance).",
+        "Limit data elements to least-necessary to support safety functions."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Privacy Violation",
+          "type": "OR",
+          "children": [
+            {
+              "id": "correlate",
+              "label": "Correlate Identifiers",
+              "type": "OR",
+              "children": [
+                {
+                  "id": "pseudonym_link",
+                  "label": "Link pseudonym certificates",
+                  "type": "LEAF"
+                },
+                {
+                  "id": "pattern_track",
+                  "label": "Track via movement patterns",
+                  "type": "LEAF"
+                }
+              ]
+            },
+            {
+              "id": "collect",
+              "label": "Collect and store broadcasts at scale",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-003:2712aa0d7222",
+      "scenario_id": "V2X-003",
+      "title": "V2X Certificate Authority Compromise",
+      "description": "Attacker compromises V2X PKI/CA infrastructure to issue fraudulent certificates and undermine trust.",
+      "attack_vector": "V2X PKI Infrastructure",
+      "attacker_profile": "Sophisticated attacker with CA access",
+      "damage_scenario": "System-wide trust breakdown, undetectable spoofing, widespread compromise",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.9,
+        "risk": 0.774,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:CybersecurityGovernance",
+        "ISO21434:ProductDevelopment"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1",
+        "CSMS-2.2"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Protect CA private keys with HSM and strong operational controls.",
+        "Segment PKI infrastructure and enforce least privilege.",
+        "Continuously audit certificate issuance and anomaly patterns.",
+        "Implement robust certificate lifecycle management and incident response."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Certificate Authority Compromise",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-004:ce433d401090",
+      "scenario_id": "V2X-004",
+      "title": "V2X Message Replay Attack",
+      "description": "Attacker replays legitimate V2X messages out of context to induce unsafe decisions.",
+      "attack_vector": "V2X Communication",
+      "attacker_profile": "Remote attacker with V2X receiver/transmitter",
+      "damage_scenario": "Outdated or false alerts, confusion, unsafe maneuvers",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.75,
+        "risk": 0.645,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:VerificationValidation"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Enforce freshness windows using timestamps and system time assumptions.",
+        "Use nonce/sequence validation where applicable.",
+        "Maintain replay cache/window sized to message rates and safety timing needs."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Message Replay Attack",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-005:2cb881e7f758",
+      "scenario_id": "V2X-005",
+      "title": "V2X Denial of Service (DoS)",
+      "description": "Attacker floods V2X channels with traffic to degrade safety message processing.",
+      "attack_vector": "V2X Communication",
+      "attacker_profile": "Remote attacker with V2X transmitter",
+      "damage_scenario": "Communication disruption, delayed processing, safety feature degradation",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.75,
+        "risk": 0.645,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:SecurityMonitoring",
+        "ISO21434:VerificationValidation"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-4.1",
+        "CSMS-5.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Rate-limit verification and parsing pipelines; prioritize safety-critical messages.",
+        "Apply queueing with backpressure and message prioritization.",
+        "Detect message flooding and isolate suspicious RSU/OBU sources."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Denial of Service (DoS)",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-006:3fd515e178fa",
+      "scenario_id": "V2X-006",
+      "title": "V2X Pseudonym Certificate Tracking",
+      "description": "Attacker correlates pseudonym certificates to track a vehicle across time and locations.",
+      "attack_vector": "V2X Privacy System",
+      "attacker_profile": "Sophisticated attacker with V2X analysis capabilities",
+      "damage_scenario": "Long-term vehicle tracking, privacy violation, identity exposure",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.75,
+        "risk": 0.645,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:CybersecurityGovernance"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Implement pseudonym certificate rotation per system design requirements.",
+        "Reduce linkability (minimize stable identifiers in broadcasts).",
+        "Apply privacy engineering controls (mix-zones / correlation resistance).",
+        "Limit data elements to least-necessary to support safety functions."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Pseudonym Certificate Tracking",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-007:989c7194efba",
+      "scenario_id": "V2X-007",
+      "title": "V2X Message Injection via Compromised RSU",
+      "description": "Compromised RSU injects malicious V2X messages to influence many vehicles at scale.",
+      "attack_vector": "V2X Infrastructure (RSU)",
+      "attacker_profile": "Attacker with RSU access (physical or remote)",
+      "damage_scenario": "Large-scale message manipulation, traffic disruption, safety risks",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.9,
+        "risk": 0.774,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:ProductDevelopment",
+        "ISO21434:SecurityMonitoring"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1",
+        "CSMS-2.2",
+        "CSMS-4.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Follow applicable V2X security standards and profiles.",
+        "Perform periodic security testing (fuzzing, protocol validation, penetration tests).",
+        "Implement monitoring and incident response playbooks for V2X anomalies."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Message Injection via Compromised RSU",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-008:9fb0ccbe62e3",
+      "scenario_id": "V2X-008",
+      "title": "V2X Message Integrity Violation",
+      "description": "Attacker modifies V2X message contents without detection due to missing integrity controls.",
+      "attack_vector": "V2X Message Integrity",
+      "attacker_profile": "Remote attacker with V2X manipulation capabilities",
+      "damage_scenario": "False information propagation, safety system compromise",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.9,
+        "risk": 0.774,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:SecurityConcept",
+        "ISO21434:VerificationValidation"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1",
+        "CSMS-2.2"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Follow applicable V2X security standards and profiles.",
+        "Perform periodic security testing (fuzzing, protocol validation, penetration tests).",
+        "Implement monitoring and incident response playbooks for V2X anomalies."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Message Integrity Violation",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-009:72c4c9941f86",
+      "scenario_id": "V2X-009",
+      "title": "V2X Key Management Failure",
+      "description": "Weak key lifecycle management enables key leakage, message forgery, and systemic compromise.",
+      "attack_vector": "V2X Key Management",
+      "attacker_profile": "Attacker with key or key-system access",
+      "damage_scenario": "System-wide message forgery, breach of trust, long-lived compromise",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.9,
+        "risk": 0.774,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:CybersecurityGovernance",
+        "ISO21434:ProductDevelopment"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1",
+        "CSMS-2.2"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Use HSM/TPM-backed key storage and signing operations.",
+        "Implement key rotation and revocation processes with audit trails.",
+        "Harden provisioning and distribution workflows; monitor for leakage indicators."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Key Management Failure",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "threat_id": "V2X-010:d0a90b489c39",
+      "scenario_id": "V2X-010",
+      "title": "V2X Message Timing Attack",
+      "description": "Attacker manipulates timing/freshness assumptions to induce desynchronization or unsafe decisions.",
+      "attack_vector": "V2X Timing",
+      "attacker_profile": "Remote attacker with V2X timing manipulation",
+      "damage_scenario": "Safety desynchronization, false collision warnings, degraded decision-making",
+      "score": {
+        "likelihood": 0.86,
+        "impact": 0.75,
+        "risk": 0.645,
+        "confidence": 0.7
+      },
+      "matched_patterns": [],
+      "matched_cwes": [],
+      "iso21434_tags": [
+        "ISO21434:TARA",
+        "ISO21434:VerificationValidation"
+      ],
+      "iso21434_clauses": [],
+      "unece_r155_controls": [
+        "CSMS-2.1"
+      ],
+      "related_evidence": [
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_root.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "7faa7ba5fd03e098bb6fa87969844d6440a466f56eb2df0a5c611ef99e5c9d02",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_elementwise.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "e8a2547dcea8e56ffef7f20aa84e63b95899cceaaccbfb16f59a283274fbc182",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_tstutils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "f27616b4ac358ae0d4ec5b22280c5930fc889f6742fcb3c59f70af74c38c6308",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/scipy/optimize/_chandrupatla.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "00e43359fc736c22ee0a8e9afacaeaf0b70259c5945f2625137fb5e4ab28b52e",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "cbb17e1ad6d23cb61b3f9a14621eae9c22328c1e13c1d417dac7e6c68345ff14",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "HYBRID-001: Hybrid TLS / PQC Indication",
+          "file_path": "venv/lib/python3.14/site-packages/torch/distributed/fsdp/_runtime_utils.py",
+          "rule_id": "HYBRID-001",
+          "severity": "info",
+          "cwe_id": null,
+          "evidence_hash": "15aa64d42e266fbe07f6c4e8f8359fd662933b4339c29b98334c768b01906c01",
+          "details": {
+            "rule_id": "HYBRID-001",
+            "rule_name": "Hybrid TLS / PQC Indication",
+            "message": "HYBRID usage detected: Hybrid TLS / PQC Indication",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        },
+        {
+          "kind": "scan_result",
+          "id": null,
+          "title": "CRYPTO-005A: SHA1 Usage (Deprecated)",
+          "file_path": "venv/lib/python3.14/site-packages/google/protobuf/proto_builder.py",
+          "rule_id": "CRYPTO-005A",
+          "severity": "high",
+          "cwe_id": null,
+          "evidence_hash": "2a52d1ea826303b4cc7877a5395d79c102cc7f058b981cf866b81c53121bb46e",
+          "details": {
+            "rule_id": "CRYPTO-005A",
+            "rule_name": "SHA1 Usage (Deprecated)",
+            "message": "SHA1 usage detected: SHA1 Usage (Deprecated)",
+            "raw_line": "",
+            "matched_patterns": [],
+            "keyword_hint": true,
+            "raw_cwe_id": null
+          }
+        }
+      ],
+      "mitigations": [
+        "Follow applicable V2X security standards and profiles.",
+        "Perform periodic security testing (fuzzing, protocol validation, penetration tests).",
+        "Implement monitoring and incident response playbooks for V2X anomalies."
+      ],
+      "attack_tree": {
+        "root": {
+          "id": "root",
+          "label": "V2X Message Timing Attack",
+          "type": "OR",
+          "children": [
+            {
+              "id": "access",
+              "label": "Gain V2X access (receiver/transmitter/RSU)",
+              "type": "LEAF"
+            },
+            {
+              "id": "execute",
+              "label": "Execute attack path",
+              "type": "LEAF"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+"""Advanced code fix generator with automotive security rule integration."""
+import os
+import re
+from typing import Dict, Any, Optional, List, Tuple
+from pathlib import Path
+from app.models.scan import ScanResult
+from app.models.vulnerability import Vulnerability
+from app.services.scanner.automotive_scanner import AutomotiveSecurityScanner
+
+
+class CodeFixGenerator:
+    """Generates secure code fixes based on scan results and security rules."""
+    
+    def __init__(self):
+        self.scanner = AutomotiveSecurityScanner()
+        self.all_rules = {
+            **self.scanner.AUTOSAR_ADAPTIVE_RULES,
+            **self.scanner.ROS2_RULES
+        }
+    
+    def generate_fix_from_scan_result(
+        self,
+        scan_result: ScanResult,
+        source_path: str
+    ) -> Dict[str, Any]:
+        """
+        Generate a secure code fix from a scan result.
+        
+        Returns:
+            Dictionary with original_code, fixed_code, diff, and metadata
+        """
+        rule_id = scan_result.rule_id
+        file_path = scan_result.file_path
+        line_number = int(scan_result.line_number) if scan_result.line_number else 0
+        
+        # Get rule information
+        rule = self.all_rules.get(rule_id)
+        if not rule:
+            # Fallback to scan result metadata
+            rule = {
+                "remediation": scan_result.raw_data.get("remediation", ""),
+                "remediation_code": scan_result.raw_data.get("remediation_code", ""),
+                "cwe_id": scan_result.raw_data.get("cwe_id"),
+                "iso21434_clause": scan_result.raw_data.get("iso21434_clause")
+            }
+        
+        # Read the source file
+        full_file_path = os.path.join(source_path, file_path)
+        if not os.path.exists(full_file_path):
+            raise FileNotFoundError(f"Source file not found: {full_file_path}")
+        
+        with open(full_file_path, 'r', encoding='utf-8', errors='ignore') as f:
+            lines = f.readlines()
+        
+        if line_number < 1 or line_number > len(lines):
+            raise ValueError(f"Invalid line number: {line_number}")
+        
+        original_line = lines[line_number - 1]
+        original_code = original_line.strip()
+        
+        # Generate fixed code
+        fixed_code = self._generate_fixed_code(
+            original_code,
+            rule,
+            scan_result,
+            lines,
+            line_number
+        )
+        
+        # Generate context-aware diff
+        diff = self._generate_context_diff(
+            lines,
+            line_number,
+            original_code,
+            fixed_code
+        )
+        
+        return {
+            "original_code": original_code,
+            "fixed_code": fixed_code,
+            "diff": diff,
+            "file_path": file_path,
+            "line_number": line_number,
+            "rule_id": rule_id,
+            "cwe_id": rule.get("cwe_id"),
+            "iso21434_clause": rule.get("iso21434_clause"),
+            "remediation_guidance": rule.get("remediation", ""),
+            "context_before": lines[max(0, line_number - 3):line_number - 1],
+            "context_after": lines[line_number:min(len(lines), line_number + 2)]
+        }
+    
+    def _generate_fixed_code(
+        self,
+        original_code: str,
+        rule: Dict[str, Any],
+        scan_result: ScanResult,
+        all_lines: List[str],
+        line_number: int
+    ) -> str:
+        """Generate fixed code based on rule and context."""
+        code_lower = original_code.lower()
+        rule_id = scan_result.rule_id
+        
+        # Use rule-specific remediation code if available
+        if rule.get("remediation_code"):
+            remediation_code = rule["remediation_code"]
+            # Try to adapt the remediation code to the actual code
+            return self._adapt_remediation_code(original_code, remediation_code, rule_id)
+        
+        # Rule-specific fixes
+        if rule_id.startswith("AUTOSAR-ADAPT-001") or "memcpy" in code_lower or "strcpy" in code_lower:
+            return self._fix_unsafe_memory_ops(original_code)
+        
+        elif rule_id.startswith("AUTOSAR-ADAPT-002") or "someip" in code_lower:
+            return self._fix_input_validation(original_code, all_lines, line_number)
+        
+        elif rule_id.startswith("AUTOSAR-ADAPT-003") or any(kw in code_lower for kw in ["password", "secret", "key"]):
+            return self._fix_hardcoded_credentials(original_code)
+        
+        elif rule_id.startswith("AUTOSAR-ADAPT-004") or "service" in code_lower or "invoke" in code_lower:
+            return self._fix_missing_authentication(original_code, all_lines, line_number)
+        
+        elif rule_id.startswith("AUTOSAR-ADAPT-005") or "send" in code_lower or "transmit" in code_lower:
+            return self._fix_unencrypted_transmission(original_code)
+        
+        elif rule_id.startswith("AUTOSAR-ADAPT-008") or any(kw in code_lower for kw in ["md5", "sha1", "des"]):
+            return self._fix_weak_crypto(original_code)
+        
+        elif rule_id.startswith("ROS2-001") or "subscribe" in code_lower:
+            return self._fix_ros2_subscription(original_code, all_lines, line_number)
+        
+        elif rule_id.startswith("ROS2-002") or "service" in code_lower:
+            return self._fix_ros2_service(original_code, all_lines, line_number)
+        
+        elif rule_id.startswith("ROS2-003") or "dds" in code_lower:
+            return self._fix_dds_encryption(original_code, all_lines, line_number)
+        
+        # Default: add security hardening
+        return f"{original_code}  // SECURITY: Hardened - {rule.get('remediation', 'Review required')}"
+    
+    def _adapt_remediation_code(
+        self,
+        original_code: str,
+        remediation_code: str,
+        rule_id: str
+    ) -> str:
+        """Adapt remediation code template to actual code."""
+        # Extract variable names from original code
+        var_pattern = r'(\w+)\s*='
+        original_vars = re.findall(var_pattern, original_code)
+        
+        # Replace placeholders in remediation code
+        fixed = remediation_code
+        if original_vars:
+            # Try to use first variable name
+            fixed = fixed.replace("dest", original_vars[0] if original_vars else "dest")
+            fixed = fixed.replace("src", original_vars[1] if len(original_vars) > 1 else "src")
+        
+        return fixed.strip()
+    
+    def _fix_unsafe_memory_ops(self, code: str) -> str:
+        """Fix unsafe memory operations."""
+        # Replace memcpy with memcpy_s
+        if "memcpy" in code.lower():
+            # Extract parameters
+            match = re.search(r'memcpy\s*\(([^)]+)\)', code, re.IGNORECASE)
+            if match:
+                params = match.group(1)
+                # Add size parameter check
+                return f"memcpy_s({params});  // SECURITY: Safe memory copy with bounds checking"
+            return code.replace("memcpy", "memcpy_s")
+        
+        # Replace strcpy with strncpy_s
+        if "strcpy" in code.lower():
+            match = re.search(r'strcpy\s*\(([^)]+)\)', code, re.IGNORECASE)
+            if match:
+                params = match.group(1)
+                return f"strncpy_s({params}, sizeof(dest));  // SECURITY: Safe string copy with size limit"
+            return code.replace("strcpy", "strncpy_s")
+        
+        return code
+    
+    def _fix_input_validation(self, code: str, all_lines: List[str], line_number: int) -> str:
+        """Add input validation."""
+        # Add validation before the line
+        indent = len(code) - len(code.lstrip())
+        indent_str = " " * indent
+        
+        validation_code = f"{indent_str}// SECURITY: Input validation\n"
+        validation_code += f"{indent_str}if (!validate_input({code.strip()})) {{\n"
+        validation_code += f"{indent_str}    return ERROR_INVALID_INPUT;\n"
+        validation_code += f"{indent_str}}}\n"
+        validation_code += code
+        
+        return validation_code
+    
+    def _fix_hardcoded_credentials(self, code: str) -> str:
+        """Fix hardcoded credentials."""
+        # Extract variable name
+        match = re.search(r'(\w+)\s*=\s*["\']([^"\']+)["\']', code)
+        if match:
+            var_name = match.group(1)
+            return f"{var_name} = get_secure_secret(\"{var_name}\");  // SECURITY: Load from secure storage"
+        
+        # For #define
+        match = re.search(r'#define\s+(\w+)\s+["\']([^"\']+)["\']', code)
+        if match:
+            define_name = match.group(1)
+            return f"// SECURITY: Remove hardcoded value\n// Use: {define_name} = get_secure_secret(\"{define_name}\");"
+        
+        return code
+    
+    def _fix_missing_authentication(self, code: str, all_lines: List[str], line_number: int) -> str:
+        """Add authentication check."""
+        indent = len(code) - len(code.lstrip())
+        indent_str = " " * indent
+        
+        auth_code = f"{indent_str}// SECURITY: Authentication check\n"
+        auth_code += f"{indent_str}if (!authenticate_caller(caller_id)) {{\n"
+        auth_code += f"{indent_str}    return AUTH_ERROR;\n"
+        auth_code += f"{indent_str}}}\n"
+        auth_code += code
+        
+        return auth_code
+    
+    def _fix_unencrypted_transmission(self, code: str) -> str:
+        """Add encryption to transmission."""
+        if "send" in code.lower() or "transmit" in code.lower():
+            # Extract data parameter
+            match = re.search(r'(send|transmit)\s*\(([^)]+)\)', code, re.IGNORECASE)
+            if match:
+                func_name = match.group(1)
+                params = match.group(2)
+                # Add encryption
+                return f"encrypted_data = encrypt({params});\n{code.replace(params, 'encrypted_data')}  // SECURITY: Encrypted transmission"
+        
+        return code
+    
+    def _fix_weak_crypto(self, code: str) -> str:
+        """Replace weak cryptographic algorithms."""
+        replacements = {
+            "md5": "sha256",
+            "MD5": "SHA256",
+            "sha1": "sha256",
+            "SHA1": "SHA256",
+            "des": "aes256",
+            "DES": "AES256"
+        }
+        
+        fixed = code
+        for old, new in replacements.items():
+            fixed = fixed.replace(old, new)
+        
+        if fixed != code:
+            return f"{fixed}  // SECURITY: Replaced weak algorithm with strong alternative"
+        
+        return code
+    
+    def _fix_ros2_subscription(self, code: str, all_lines: List[str], line_number: int) -> str:
+        """Fix ROS2 subscription with validation."""
+        # Add validation callback wrapper
+        if "create_subscription" in code.lower():
+            return f"{code}\n// SECURITY: Add message validation in callback function"
+        
+        return code
+    
+    def _fix_ros2_service(self, code: str, all_lines: List[str], line_number: int) -> str:
+        """Fix ROS2 service with access control."""
+        indent = len(code) - len(code.lstrip())
+        indent_str = " " * indent
+        
+        auth_code = f"{indent_str}// SECURITY: Service access control\n"
+        auth_code += f"{indent_str}if (!authorize_service_access(caller_id, service_name)) {{\n"
+        auth_code += f"{indent_str}    return PERMISSION_DENIED;\n"
+        auth_code += f"{indent_str}}}\n"
+        auth_code += code
+        
+        return auth_code
+    
+    def _fix_dds_encryption(self, code: str, all_lines: List[str], line_number: int) -> str:
+        """Add DDS security configuration."""
+        # Add DDS security setup
+        if "DomainParticipant" in code or "create_participant" in code.lower():
+            return f"// SECURITY: Enable DDS Security\nparticipant_qos.property(\"dds.sec.auth.plugin\", \"builtin.PKI\");\nparticipant_qos.property(\"dds.sec.crypto.plugin\", \"builtin.AES-GCM-GMAC\");\n{code}"
+        
+        return code
+    
+    def _generate_context_diff(
+        self,
+        all_lines: List[str],
+        line_number: int,
+        original_code: str,
+        fixed_code: str
+    ) -> str:
+        """Generate a context-aware diff."""
+        context_lines = 3
+        start_line = max(0, line_number - context_lines - 1)
+        end_line = min(len(all_lines), line_number + context_lines)
+        
+        diff_lines = []
+        diff_lines.append(f"@@ -{line_number} +{line_number} @@")
+        diff_lines.append("")
+        
+        # Context before
+        for i in range(start_line, line_number - 1):
+            diff_lines.append(f" {all_lines[i].rstrip()}")
+        
+        # Changed line
+        diff_lines.append(f"-{original_code}")
+        diff_lines.append(f"+{fixed_code}")
+        
+        # Context after
+        for i in range(line_number, end_line):
+            diff_lines.append(f" {all_lines[i].rstrip()}")
+        
+        return "\n".join(diff_lines)
+    
+    def apply_fix_to_file(
+        self,
+        file_path: str,
+        line_number: int,
+        original_code: str,
+        fixed_code: str,
+        backup: bool = True
+    ) -> bool:
+        """
+        Apply a code fix to a file.
+        
+        Returns:
+            True if successful, False otherwise
+        """
+        if not os.path.exists(file_path):
+            return False
+        
+        # Create backup
+        if backup:
+            backup_path = f"{file_path}.backup"
+            with open(file_path, 'r', encoding='utf-8') as src:
+                with open(backup_path, 'w', encoding='utf-8') as dst:
+                    dst.write(src.read())
+        
+        # Read file
+        with open(file_path, 'r', encoding='utf-8') as f:
+            lines = f.readlines()
+        
+        if line_number < 1 or line_number > len(lines):
+            return False
+        
+        # Replace line
+        original_line = lines[line_number - 1]
+        if original_code.strip() in original_line:
+            # Handle multi-line fixes
+            if '\n' in fixed_code:
+                fixed_lines = fixed_code.split('\n')
+                lines[line_number - 1:line_number] = [f"{line}\n" for line in fixed_lines]
+            else:
+                # Preserve indentation
+                indent = len(original_line) - len(original_line.lstrip())
+                fixed_line = " " * indent + fixed_code.lstrip() + "\n"
+                lines[line_number - 1] = fixed_line
+        
+        # Write file
+        with open(file_path, 'w', encoding='utf-8') as f:
+            f.writelines(lines)
+        
+        return True
+

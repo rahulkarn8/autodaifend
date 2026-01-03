@@ -1,0 +1,192 @@
+[
+  {
+    "threat_id": "TARA-V2X-4e7f462a93606cf7",
+    "title": "V2X Message Spoofing Attack",
+    "description": "Attacker forges V2X messages (e.g., BSM/EEBL/TIM) to mislead vehicles and trigger unsafe behavior.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542276+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-954808ffc1774c58",
+    "title": "V2X Privacy Violation",
+    "description": "Attacker tracks vehicle location and behavior by analyzing V2X broadcasts and correlating identifiers.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542324+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-0a49dd836a993f20",
+    "title": "V2X Certificate Authority Compromise",
+    "description": "Attacker compromises V2X PKI/CA infrastructure to issue fraudulent certificates and undermine trust.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542360+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-0b0ff97a0bdbcecf",
+    "title": "V2X Message Replay Attack",
+    "description": "Attacker replays legitimate V2X messages out of context to induce unsafe decisions.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542386+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-2feaa6830389b2ac",
+    "title": "V2X Denial of Service (DoS)",
+    "description": "Attacker floods V2X channels with traffic to degrade safety message processing.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542411+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-76e8c402a275ac46",
+    "title": "V2X Pseudonym Certificate Tracking",
+    "description": "Attacker correlates pseudonym certificates to track a vehicle across time and locations.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542435+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-7d263eaa75b9922b",
+    "title": "V2X Message Injection via Compromised RSU",
+    "description": "Compromised RSU injects malicious V2X messages to influence many vehicles at scale.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542458+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-8fdef2aae9d817d5",
+    "title": "V2X Message Integrity Violation",
+    "description": "Attacker modifies V2X message contents without detection due to missing integrity controls.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542481+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-d3cb18d98f369d8c",
+    "title": "V2X Key Management Failure",
+    "description": "Weak key lifecycle management enables key leakage, message forgery, and systemic compromise.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542505+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-9c5dac141a2b2aa1",
+    "title": "V2X Message Timing Attack",
+    "description": "Attacker manipulates timing/freshness assumptions to induce desynchronization or unsafe decisions.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:51:16.542528+00:00"
+  }
+]

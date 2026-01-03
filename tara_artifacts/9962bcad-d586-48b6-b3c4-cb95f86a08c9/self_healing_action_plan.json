@@ -1,0 +1,152 @@
+[
+  {
+    "threat_id": "TARA-V2X-4e7f462a93606cf7",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-954808ffc1774c58",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-0a49dd836a993f20",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-0b0ff97a0bdbcecf",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-2feaa6830389b2ac",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-76e8c402a275ac46",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-7d263eaa75b9922b",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-8fdef2aae9d817d5",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-d3cb18d98f369d8c",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-9c5dac141a2b2aa1",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  }
+]

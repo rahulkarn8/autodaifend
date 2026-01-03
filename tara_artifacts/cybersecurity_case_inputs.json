@@ -1,0 +1,420 @@
+[
+  {
+    "threat_id": "TARA-V2X-ea91263a751cc8ca",
+    "title": "V2X Message Spoofing Attack",
+    "description": "Attacker forges V2X messages (e.g., BSM/EEBL/TIM) to mislead vehicles and trigger unsafe behavior.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317807+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-c039b6aa484936b2",
+    "title": "V2X Privacy Violation",
+    "description": "Attacker tracks vehicle location and behavior by analyzing V2X broadcasts and correlating identifiers.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317857+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-773b28d74f7b09b0",
+    "title": "V2X Certificate Authority Compromise",
+    "description": "Attacker compromises V2X PKI/CA infrastructure to issue fraudulent certificates and undermine trust.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317888+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-e9df16a350b79e92",
+    "title": "V2X Message Replay Attack",
+    "description": "Attacker replays legitimate V2X messages out of context to induce unsafe decisions.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317913+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-2ae5b62acf3d99e8",
+    "title": "V2X Denial of Service (DoS)",
+    "description": "Attacker floods V2X channels with traffic to degrade safety message processing.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317937+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-4b80fe7f3c704672",
+    "title": "V2X Pseudonym Certificate Tracking",
+    "description": "Attacker correlates pseudonym certificates to track a vehicle across time and locations.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317962+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-2ff697e81b2722e3",
+    "title": "V2X Message Injection via Compromised RSU",
+    "description": "Compromised RSU injects malicious V2X messages to influence many vehicles at scale.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.317984+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-796593a074b9c784",
+    "title": "V2X Message Integrity Violation",
+    "description": "Attacker modifies V2X message contents without detection due to missing integrity controls.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318009+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-27ac415f13919a5e",
+    "title": "V2X Key Management Failure",
+    "description": "Weak key lifecycle management enables key leakage, message forgery, and systemic compromise.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318033+00:00"
+  },
+  {
+    "threat_id": "TARA-V2X-47245d192c62dff4",
+    "title": "V2X Message Timing Attack",
+    "description": "Attacker manipulates timing/freshness assumptions to induce desynchronization or unsafe decisions.",
+    "attack_vector": null,
+    "attacker_profile": null,
+    "damage_scenario": null,
+    "risk_score": 0.5,
+    "threat_level": "MEDIUM",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318056+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-cc474a407324cd45",
+    "title": "Malicious OTA Update Injection",
+    "description": "Attacker injects malicious firmware update via compromised OTA channel to gain vehicle control",
+    "attack_vector": "OTA Update Channel",
+    "attacker_profile": "Remote attacker with OTA server/network access",
+    "damage_scenario": "Complete vehicle compromise, backdoor installation, persistent access, safety system manipulation",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318085+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-ef9d1bffc9eac851",
+    "title": "OTA Update Rollback Attack",
+    "description": "Attacker forces rollback to vulnerable firmware version to reintroduce known security flaws",
+    "attack_vector": "OTA Update System",
+    "attacker_profile": "Remote attacker with OTA access",
+    "damage_scenario": "Reintroduction of critical vulnerabilities, security regression, system compromise",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318107+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-c3cf62120657727d",
+    "title": "OTA Update Authentication Bypass",
+    "description": "Attacker bypasses OTA update authentication to install unauthorized firmware",
+    "attack_vector": "OTA Authentication",
+    "attacker_profile": "Remote attacker with OTA channel access",
+    "damage_scenario": "Unauthorized firmware installation, vehicle compromise, backdoor deployment",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318128+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-1d085e0c7c5704bc",
+    "title": "OTA Update Integrity Violation",
+    "description": "Attacker modifies OTA update package without detection, injecting malicious code",
+    "attack_vector": "OTA Update Integrity",
+    "attacker_profile": "Remote attacker with OTA channel access",
+    "damage_scenario": "Modified firmware installation, malware injection, system compromise",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318147+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-160464c91231095e",
+    "title": "OTA Server Compromise",
+    "description": "Attacker compromises OTA update server to distribute malicious firmware to entire fleet",
+    "attack_vector": "OTA Infrastructure",
+    "attacker_profile": "Sophisticated attacker with OTA server access",
+    "damage_scenario": "Massive fleet compromise, widespread backdoor deployment, supply chain attack",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318166+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-f4d4e7b92358dc31",
+    "title": "OTA Update Channel Eavesdropping",
+    "description": "Attacker intercepts OTA update traffic to extract firmware, keys, or sensitive information",
+    "attack_vector": "OTA Communication Channel",
+    "attacker_profile": "Remote attacker with network access",
+    "damage_scenario": "Firmware reverse engineering, key extraction, intellectual property theft",
+    "risk_score": 0.6,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318185+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-83daaa8e12cc8cae",
+    "title": "OTA Update Denial of Service",
+    "description": "Attacker disrupts OTA update process to prevent security patches from being deployed",
+    "attack_vector": "OTA Update Process",
+    "attacker_profile": "Remote attacker with network access",
+    "damage_scenario": "Prevention of security updates, persistent vulnerabilities, fleet exposure",
+    "risk_score": 0.6,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318205+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-c3343c9f1c768cf8",
+    "title": "OTA Update Man-in-the-Middle Attack",
+    "description": "Attacker intercepts and modifies OTA update traffic between server and vehicle",
+    "attack_vector": "OTA Communication Channel",
+    "attacker_profile": "Remote attacker with network access (MITM position)",
+    "damage_scenario": "Malicious firmware injection, update modification, system compromise",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318227+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-3dc8d1f824df54f8",
+    "title": "OTA Update Key Compromise",
+    "description": "OTA update signing keys are compromised, allowing attacker to sign malicious updates",
+    "attack_vector": "OTA Key Management",
+    "attacker_profile": "Attacker with key access or key management system access",
+    "damage_scenario": "Undetectable malicious updates, complete OTA system compromise, fleet-wide attack",
+    "risk_score": 0.7,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318246+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-2f6a89d484558cc4",
+    "title": "OTA Update Version Downgrade",
+    "description": "Attacker forces installation of older, vulnerable firmware version",
+    "attack_vector": "OTA Version Management",
+    "attacker_profile": "Remote attacker with OTA access",
+    "damage_scenario": "Reintroduction of known vulnerabilities, security regression",
+    "risk_score": 0.6,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318265+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-c0d57e6cef506b48",
+    "title": "OTA Update Partial Installation",
+    "description": "OTA update fails partially, leaving system in inconsistent state with security gaps",
+    "attack_vector": "OTA Update Process",
+    "attacker_profile": "Attacker exploiting update failure",
+    "damage_scenario": "Inconsistent system state, security control gaps, system instability",
+    "risk_score": 0.6,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318286+00:00"
+  },
+  {
+    "threat_id": "TARA-OTA-9c8e2c83a97292bf",
+    "title": "OTA Update Race Condition",
+    "description": "Attacker exploits race condition during OTA update to install malicious code",
+    "attack_vector": "OTA Update Process",
+    "attacker_profile": "Sophisticated attacker with timing control",
+    "damage_scenario": "Malicious code injection, system compromise, persistent backdoor",
+    "risk_score": 0.6,
+    "threat_level": "HIGH",
+    "iso21434_tags": [],
+    "work_products": [
+      "ThreatAnalysisRiskAssessment",
+      "RiskTreatmentDecision",
+      "VerificationValidation"
+    ],
+    "evidence_refs": [],
+    "mitigations": [],
+    "generated_at": "2026-01-01T19:45:34.318307+00:00"
+  }
+]

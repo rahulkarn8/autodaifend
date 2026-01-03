@@ -1,0 +1,548 @@
+[
+  {
+    "threat_id": "TARA-V2X-ea91263a751cc8ca",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-c039b6aa484936b2",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-773b28d74f7b09b0",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-e9df16a350b79e92",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-2ae5b62acf3d99e8",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-4b80fe7f3c704672",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-2ff697e81b2722e3",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-796593a074b9c784",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-27ac415f13919a5e",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-V2X-47245d192c62dff4",
+    "priority": "P2",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P2",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-cc474a407324cd45",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-ef9d1bffc9eac851",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-c3cf62120657727d",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-1d085e0c7c5704bc",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-160464c91231095e",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-f4d4e7b92358dc31",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-83daaa8e12cc8cae",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-c3343c9f1c768cf8",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-3dc8d1f824df54f8",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-2f6a89d484558cc4",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-c0d57e6cef506b48",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  },
+  {
+    "threat_id": "TARA-OTA-9c8e2c83a97292bf",
+    "priority": "P1",
+    "actions": [
+      {
+        "type": "MONITOR",
+        "priority": "P1",
+        "steps": [
+          "Enable high-fidelity logging",
+          "Correlate alerts across ECUs / services",
+          "Capture forensic snapshot"
+        ]
+      },
+      {
+        "type": "ISOLATE",
+        "priority": "P1",
+        "steps": [
+          "Quarantine affected ECU / service",
+          "Apply network segmentation",
+          "Preserve safety-critical paths"
+        ]
+      },
+      {
+        "type": "ROLLBACK",
+        "priority": "P1",
+        "steps": [
+          "Freeze OTA rollout",
+          "Rollback to signed known-good firmware",
+          "Verify system integrity post-rollback"
+        ]
+      }
+    ]
+  }
+]

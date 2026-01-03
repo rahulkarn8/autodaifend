@@ -1,0 +1,238 @@
+{
+  "V2X-001": {
+    "root": {
+      "id": "root",
+      "label": "V2X Message Spoofing Attack",
+      "type": "OR",
+      "children": [
+        {
+          "id": "cert_abuse",
+          "label": "Abuse Certificate Trust",
+          "type": "OR",
+          "children": [
+            {
+              "id": "steal_keys",
+              "label": "Steal private keys from OBU/RSU",
+              "type": "LEAF"
+            },
+            {
+              "id": "fraud_issue",
+              "label": "Fraudulent certificate issuance",
+              "type": "LEAF"
+            },
+            {
+              "id": "pki_compromise",
+              "label": "Compromise PKI/CA",
+              "type": "LEAF"
+            }
+          ]
+        },
+        {
+          "id": "auth_bypass",
+          "label": "Bypass/Disable Authentication",
+          "type": "OR",
+          "children": [
+            {
+              "id": "impl_bug",
+              "label": "Exploit signature verification bug",
+              "type": "LEAF"
+            },
+            {
+              "id": "config_off",
+              "label": "Disable verification by config",
+              "type": "LEAF"
+            }
+          ]
+        },
+        {
+          "id": "inject",
+          "label": "Transmit spoofed safety messages",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-002": {
+    "root": {
+      "id": "root",
+      "label": "V2X Privacy Violation",
+      "type": "OR",
+      "children": [
+        {
+          "id": "correlate",
+          "label": "Correlate Identifiers",
+          "type": "OR",
+          "children": [
+            {
+              "id": "pseudonym_link",
+              "label": "Link pseudonym certificates",
+              "type": "LEAF"
+            },
+            {
+              "id": "pattern_track",
+              "label": "Track via movement patterns",
+              "type": "LEAF"
+            }
+          ]
+        },
+        {
+          "id": "collect",
+          "label": "Collect and store broadcasts at scale",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-003": {
+    "root": {
+      "id": "root",
+      "label": "V2X Certificate Authority Compromise",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-004": {
+    "root": {
+      "id": "root",
+      "label": "V2X Message Replay Attack",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-005": {
+    "root": {
+      "id": "root",
+      "label": "V2X Denial of Service (DoS)",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-006": {
+    "root": {
+      "id": "root",
+      "label": "V2X Pseudonym Certificate Tracking",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-007": {
+    "root": {
+      "id": "root",
+      "label": "V2X Message Injection via Compromised RSU",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-008": {
+    "root": {
+      "id": "root",
+      "label": "V2X Message Integrity Violation",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-009": {
+    "root": {
+      "id": "root",
+      "label": "V2X Key Management Failure",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  },
+  "V2X-010": {
+    "root": {
+      "id": "root",
+      "label": "V2X Message Timing Attack",
+      "type": "OR",
+      "children": [
+        {
+          "id": "access",
+          "label": "Gain V2X access (receiver/transmitter/RSU)",
+          "type": "LEAF"
+        },
+        {
+          "id": "execute",
+          "label": "Execute attack path",
+          "type": "LEAF"
+        }
+      ]
+    }
+  }
+}
